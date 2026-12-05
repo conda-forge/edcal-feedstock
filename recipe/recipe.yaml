@@ -32,7 +32,7 @@ requirements:
     - joblib
     - pyside6
     - pyqtgraph
-    - pyshortcuts
+    - pyshortcuts >=1.9.10
 
 tests:
   - python:
